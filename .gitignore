@@ -10,3 +10,6 @@ server/db.js
 server/db.js
 server/db.js
 server/db.js
+
+# environment files (never commit)
+.env
